@@ -1,0 +1,12 @@
+{
+  "verifiedAt": "2026-11-16T08:02:38+08:00",
+  "liveBrowserModelChain": true,
+  "model": "deepseek-v4-1-flash-261017",
+  "localCalculation": true,
+  "providerLatencyMs": 1639,
+  "reportedTokens": 647,
+  "tableAndOrderingMatchRules": true,
+  "queryDatasetMatches": true,
+  "businessAPIConnected": false,
+  "businessAuthorizationConfigured": false
+}

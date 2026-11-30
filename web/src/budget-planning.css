@@ -1,0 +1,194 @@
+.planning-desk .planning-unsupported{margin-bottom:20px}
+.planning-desk .planning-session-note{font-size:12px;line-height:1.85;color:#5b6d61;margin:-5px 0 21px;max-width:920px}
+.planning-desk .planning-session-note.retention-unavailable{color:#8b6545}
+.planning-desk .planning-reference-strip{display:flex;align-items:center;gap:28px;margin:0 0 22px;padding:21px 25px;border:1px solid #e2ded3;border-radius:19px;background:linear-gradient(115deg,#faf8f1,#f3f5ef);box-shadow:inset 0 1px 0 #fff}
+.planning-desk .planning-reference-strip>div{flex:1;min-width:0}
+.planning-desk .planning-reference-strip>svg{color:#9ba598;flex-shrink:0}
+.planning-desk .planning-reference-strip span{font-size:10px;color:#8e9686;display:block;margin-bottom:7px}
+.planning-desk .planning-reference-strip strong{font-size:16px;line-height:1.6;color:#536861;font-weight:500;display:block;font-variant-numeric:tabular-nums;letter-spacing:-.25px}
+.planning-desk .planning-reference-strip>div:last-child strong{color:#5a6c70}
+.planning-desk .planning-reference-strip small{font-size:10px;line-height:1.9;display:block;color:#9aa18f;margin-top:5px}
+.planning-desk .budget-total-card{background:linear-gradient(145deg,#fffef9,#faf8f2);border-color:#e5dfd3}
+.planning-desk .budget-total-input{padding-bottom:18px;border-color:#e5e4d9}
+.planning-desk .budget-total-input input{font-size:34px;color:#47605b;min-width:0;letter-spacing:-1px}
+.planning-desk .budget-total-input input[aria-invalid=true]{color:#9f6f4f}
+.planning-desk .budget-balance{gap:14px;align-items:flex-start;padding:18px 0 15px}
+.planning-desk .budget-balance>span{min-width:0;flex:1;font-size:10px;color:#8b978a;line-height:1.7}
+.planning-desk .budget-balance strong{font-size:18px;line-height:1.5;overflow-wrap:anywhere;font-weight:500;color:#536b62;margin:6px 0 4px}
+.planning-desk .budget-balance>span>small{display:block;font-size:9px;line-height:1.8;color:#9aa390}
+.planning-desk .budget-balance>.negative strong{color:#a56f58}
+.planning-desk .allocation-meter{height:6px;background:#e9ebe1}
+.planning-desk .allocation-meter.invalid-meter{background:repeating-linear-gradient(120deg,#efe8da 0,#efe8da 4px,#e2d9c7 4px,#e2d9c7 5px)}
+.planning-desk .allocation-meter>i{flex-shrink:0}
+.planning-desk .planning-period-inputs{margin-top:23px;padding-top:21px;border-top:1px solid #e7e6dc}
+.planning-desk .planning-period-inputs h3{font-size:12px;color:#60756a;font-weight:500;margin:0 0 14px}
+.planning-desk .planning-period-inputs>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px}
+.planning-desk .planning-period-inputs label,.planning-desk .planning-notes label,.planning-desk .planning-tool-details label{display:flex;flex-direction:column;gap:7px;font-size:10px;line-height:1.7;color:#879784;min-width:0}
+.planning-desk .planning-period-inputs input,.planning-desk .planning-notes input,.planning-desk .planning-notes textarea,.planning-desk .planning-tool-details input,.planning-desk .planning-tool-details textarea{min-width:0;width:100%;padding:9px 10px;font-size:11px;line-height:1.7;border:1px solid #dfe5d8;border-radius:9px;background:#fffffc;color:#5c7665;box-shadow:inset 0 1px 0 #fff;outline:none;transition:border-color .15s,box-shadow .15s}
+.planning-desk .planning-period-inputs input:focus,.planning-desk .planning-notes input:focus,.planning-desk .planning-notes textarea:focus,.planning-desk .planning-tool-details input:focus,.planning-desk .planning-tool-details textarea:focus{border-color:#94b2a2;box-shadow:0 0 0 3px #719b7a0e}
+.planning-desk .planning-period-inputs input[type=date]{padding:8px 6px;letter-spacing:-.4px}
+.planning-desk .planning-period-inputs input::placeholder,.planning-desk .planning-notes input::placeholder,.planning-desk .planning-notes textarea::placeholder,.planning-desk .planning-tool-details input::placeholder,.planning-desk .planning-tool-details textarea::placeholder{color:#b0b8a8;font-size:10px}
+.planning-desk .planning-period-inputs .planning-objective{margin-top:14px}
+.planning-desk .planning-notes{margin-top:20px;border-top:1px solid #e8e7dd;border-bottom:1px solid #e8e7dd;padding:14px 0}
+.planning-desk .planning-notes>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;font-size:11px;color:#75866f;list-style:none;line-height:1.8}
+.planning-desk .planning-notes>summary::-webkit-details-marker{display:none}
+.planning-desk .planning-notes>summary>span{display:flex;align-items:center;gap:5px;color:#a1a68e;font-size:9px;white-space:nowrap}
+.planning-desk .planning-notes[open]>summary{margin-bottom:15px}
+.planning-desk .planning-notes[open]>summary>span>svg{transform:rotate(180deg)}
+.planning-desk .planning-notes label+label{margin-top:13px}
+.planning-desk .planning-notes textarea,.planning-desk .planning-tool-details textarea{resize:vertical;min-height:62px}
+.planning-desk .budget-seed-actions{margin-top:21px;gap:10px;align-items:stretch}
+.planning-desk .budget-seed-actions>.button:first-child{background:#edf2e9;border-color:#dce6d3;color:#5b795f;font-size:11px;min-height:36px;padding:9px;justify-content:center}
+.planning-desk .planning-reset,.planning-desk .planning-undo{justify-content:center;font-size:10px;color:#8e9c85;min-height:25px}
+.planning-desk .planning-undo{color:#728f7c}
+.planning-desk .draft-hint{color:#95a08c;font-size:10px;line-height:1.9;margin-top:13px;gap:7px}
+.planning-desk .draft-hint>svg{flex-shrink:0;margin-top:3px;color:#a6b09a}
+.planning-desk .planning-threshold-toggle{font-size:10px;color:#8d9c83;gap:6px;min-height:27px;line-height:1.7}
+.planning-desk .planning-threshold-toggle>svg:last-child{margin-left:auto}
+.planning-desk .draft-advanced{margin-top:13px;border-color:#e7e7dc}
+.planning-desk .draft-advanced input{background:#fffffc;border-color:#dfe5d8;color:#5c7665;border-radius:9px;font-size:11px}
+.planning-desk .draft-advanced label{color:#83947b;font-size:10px}
+.planning-desk .draft-advanced>small{font-size:10px;line-height:1.9;color:#a0a78e;margin-top:9px}
+.planning-desk .budget-allocation-board{background:#f0f3ee;border-color:#e0e7dd;padding:23px}
+.planning-desk .budget-allocation-board>.section-heading>span{font-size:10px;color:#8c9b86;white-space:normal;text-align:right;line-height:1.8}
+.planning-desk .budget-channel-card{padding:20px;background:linear-gradient(145deg,#fffffd,#fbfcf8);border-color:#e0e7da;border-radius:18px;align-self:start}
+.planning-desk .budget-channel-card.planning-locked{border-color:#d9dfcf;background:linear-gradient(145deg,#fffef9,#f7f8f1)}
+.planning-desk .allocation-channel-heading{align-items:center;flex-direction:row;gap:7px}
+.planning-desk .allocation-channel-heading>span{font-size:14px;color:#567267;line-height:1.5}
+.planning-desk .planning-lock-button{display:flex;align-items:center;gap:5px;min-height:27px;padding:5px 7px;border:1px solid #e6e9dd;border-radius:8px;font-size:9px;color:#9ca88e;background:#fafbf6;white-space:nowrap;line-height:1.5}
+.planning-desk .planning-lock-button.locked{background:#eeeede;border-color:#daddc8;color:#8d8d66}
+.planning-desk .planning-lock-button:hover{background:#f0f4e9;color:#708663}
+.planning-desk .allocation-input{margin-top:20px;margin-bottom:13px;gap:6px}
+.planning-desk .allocation-input input{font-size:28px;color:#4a6b60;border-bottom-color:#e4e9dd;min-width:0;letter-spacing:-.8px;outline:none}
+.planning-desk .allocation-input input:focus{border-bottom-color:#95b3a0}
+.planning-desk .allocation-input input[readonly]{color:#858b69;cursor:default}
+.planning-desk .allocation-input input[aria-invalid=true]{color:#a76f53;border-bottom-color:#c7aa89}
+.planning-desk .allocation-input>span{color:#98ab93;font-size:18px}
+.planning-desk .allocation-input>small{font-size:10px;color:#9baa91;padding-left:3px}
+.planning-desk .allocation-input input::placeholder{color:#b1bba7;font-size:23px}
+.planning-desk .planning-fixed-note{font-size:9px;line-height:1.8;color:#a3a486;margin:0 0 13px}
+.planning-desk .planning-input-error{font-size:10px;color:#a37855;line-height:1.8;margin:6px 0 11px}
+.planning-desk .share-comparison{gap:4px}
+.planning-desk .share-comparison>div{height:3px;background:#eff1e9}
+.planning-desk .share-comparison>div:first-child>i{background:#c7d0c3}
+.planning-desk .allocation-reference{font-size:9px;color:#9eaa92;gap:6px;line-height:1.8;margin-top:13px}
+.planning-desk .allocation-reference>span{min-width:0}
+.planning-desk .allocation-reference>strong{white-space:nowrap}
+.planning-desk .planning-fill-remainder{display:flex;align-items:center;gap:6px;font-size:10px;color:#688c73;margin:11px 0 0;min-height:24px;line-height:1.7;padding:0}
+.planning-desk .planning-fill-remainder:hover{color:#3d7153}
+.planning-desk .planning-constraints-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 0 0;margin-top:13px;border-top:1px solid #e7ecdf;color:#829478;text-align:left;line-height:1.7}
+.planning-desk .planning-constraints-toggle>span{font-size:11px}
+.planning-desk .planning-constraints-toggle small{font-size:9px;color:#a6af98;display:block;margin-top:3px}
+.planning-desk .planning-constraints-toggle>svg{color:#a6b294;flex-shrink:0;transition:transform .15s}
+.planning-desk .planning-constraints-toggle[aria-expanded=true]>svg{transform:rotate(180deg)}
+.planning-desk .planning-tool-details{padding-top:16px;animation:planning-reveal .15s ease-out}
+.planning-desk .planning-bound-inputs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-bottom:14px}
+.planning-desk .planning-fixed-editor{margin-bottom:14px}
+.planning-desk .planning-fixed-editor>small{font-size:9px;line-height:1.8;color:#a4a78c}
+.planning-desk .allocation-legend{font-size:9px;color:#9aa68d;gap:12px;line-height:1.8;flex-wrap:wrap}
+.planning-desk .allocation-legend>span>i{background:#c7d0c3}
+.planning-desk .allocation-legend>span:nth-child(2)>i{background:#739481}
+.planning-desk .allocation-legend>span:last-child{font-size:9px;color:#a4ae94}
+.planning-desk .budget-check-action{border-color:#dde5d6;gap:17px;margin-top:23px;align-items:center}
+.planning-desk .budget-check-action>p{font-size:10px;color:#8c9c81;line-height:1.85;max-width:390px}
+.planning-desk .budget-check-action>.button{white-space:nowrap;flex-shrink:0;font-size:11px;border-radius:12px;min-height:36px}
+.planning-desk .planning-result{background:linear-gradient(145deg,#fffefa,#f8f8f2);border-color:#e1e3d7;padding:25px;border-radius:21px}
+.planning-desk .planning-result>.section-heading h2{color:#536b62;font-size:15px;line-height:1.7}
+.planning-desk .planning-result>.section-heading>.button{background:#f7f9f2;border-color:#dde6d4;color:#74916e;min-height:33px;font-size:11px}
+.planning-desk .planning-readiness{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:20px 0}
+.planning-desk .planning-readiness>div{padding:17px 19px;border-radius:14px;border:1px solid #e1e3d9;background:#f8f9f3;min-width:0}
+.planning-desk .planning-readiness>div.checked{border-color:#d7e1e1;background:#f0f5f4}
+.planning-desk .planning-readiness>div.pending{background:#f7f3e9;border-color:#e8dfc8}
+.planning-desk .planning-readiness span{display:block;font-size:10px;color:#8c9c8d;line-height:1.7;margin-bottom:7px}
+.planning-desk .planning-readiness strong{display:block;font-size:16px;font-weight:500;color:#587072;line-height:1.7;letter-spacing:-.25px}
+.planning-desk .planning-readiness>.pending strong{color:#9c865e}
+.planning-desk .planning-readiness small{display:block;font-size:10px;color:#95a18d;line-height:1.9;margin-top:7px}
+.planning-desk .planning-readiness>.pending small{color:#aa9c7b}
+.planning-desk .planning-result-period{display:flex;align-items:center;gap:11px;flex-wrap:wrap;font-size:11px;line-height:1.8;color:#96a18c;margin:18px 0}
+.planning-desk .planning-result-period>strong{font-weight:500;color:#647d6d}
+.planning-desk .planning-result-period>svg{color:#a5b098}
+.planning-desk .planning-result-period>small{font-size:10px;flex-basis:100%;color:#aa946c}
+.planning-desk .draft-check-values{border-color:#e3e7db}
+.planning-desk .draft-check-values>span{color:#96a18c;font-size:10px}
+.planning-desk .draft-check-values strong{font-size:23px;font-weight:500;color:#5b7163;line-height:1.6;overflow-wrap:anywhere}
+.planning-desk .draft-check-values>.negative strong{color:#a56f58}
+.planning-desk .draft-checks>div{border-color:#e9ecdf;display:grid;grid-template-columns:minmax(110px,1fr) minmax(150px,1fr) auto;gap:20px;align-items:start;padding:14px 0;font-size:12px}
+.planning-desk .draft-checks strong{font-size:12px;font-weight:500;line-height:1.7;color:#708668;min-width:0}
+.planning-desk .draft-checks strong>small{display:block;color:#a2ac91;font-size:10px;line-height:1.85;margin-top:4px;font-weight:400;overflow-wrap:anywhere}
+.planning-desk .draft-checks>div>span{font-size:10px;line-height:1.9;color:#9fa88d;min-width:0}
+.planning-desk .draft-checks>div>span:last-child{font-size:13px;line-height:1.6;color:#647d69;margin-left:0;text-align:right;white-space:nowrap}
+.planning-desk .planning-fix-reason{display:flex;align-items:center;gap:5px;min-height:29px;font-size:10px;color:#8b8a63;margin-top:4px;padding:0;line-height:1.7}
+.planning-desk .planning-fix-reason:hover{color:#5e7757}
+.planning-desk .draft-result-foot{font-size:11px;line-height:1.9;color:#939e86;margin-bottom:13px}
+.planning-desk .technical-details{color:#94a087;font-size:10px;line-height:1.9}
+.planning-desk .technical-details>pre{max-height:270px;overflow:auto;background:#f2f5ec;padding:15px;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere;color:#8c9b80;font-size:10px}
+.planning-desk button:active{transform:scale(.98)}
+.planning-desk button:focus-visible,.planning-desk summary:focus-visible{outline:2px solid #769c89;outline-offset:4px}
+@keyframes planning-reveal{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+@media(max-width:1180px){.planning-desk .budget-board{grid-template-columns:300px minmax(0,1fr);gap:18px}.planning-desk .budget-allocation-board{padding:20px}.planning-desk .budget-channel-card{padding:17px}.planning-desk .allocation-channel-heading{align-items:flex-start}.planning-desk .allocation-channel-heading>span{font-size:13px}.planning-desk .planning-lock-button{font-size:8px;padding:4px 5px}.planning-desk .allocation-input input{font-size:25px}.planning-desk .allocation-input>small{font-size:9px}.planning-desk .budget-check-action{align-items:stretch;flex-direction:column;gap:12px}.planning-desk .budget-check-action>.button{align-self:flex-end}.planning-desk .budget-check-action>p{max-width:none}}
+@media(max-width:980px) and (min-width:761px){.planning-desk .budget-board{grid-template-columns:280px minmax(0,1fr)}.planning-desk .budget-channel-cards{grid-template-columns:1fr}.planning-desk .budget-total-card{padding:18px}.planning-desk .allocation-channel-heading{align-items:center}.planning-desk .planning-lock-button{font-size:9px;padding:5px 7px}.planning-desk .planning-reference-strip{padding:18px 21px;gap:19px}.planning-desk .planning-reference-strip strong{font-size:14px}.planning-desk .budget-total-input input{font-size:30px}.planning-desk .budget-balance strong{font-size:16px}.planning-desk .planning-period-inputs>div{grid-template-columns:1fr}.planning-desk .planning-readiness strong{font-size:15px}}
+@media(max-width:760px){
+ .planning-desk .planning-reference-strip{display:grid;grid-template-columns:1fr;padding:18px 20px;gap:10px;border-radius:17px;margin-bottom:17px}.planning-desk .planning-reference-strip>svg{transform:rotate(90deg);height:15px;width:15px;margin:1px 0}.planning-desk .planning-reference-strip span{font-size:10px;margin-bottom:4px}.planning-desk .planning-reference-strip strong{font-size:15px;line-height:1.8}.planning-desk .planning-reference-strip small{font-size:10px;margin-top:3px;line-height:1.85}.planning-desk .budget-board{grid-template-columns:1fr;gap:23px}.planning-desk .budget-total-card{padding:20px;border-radius:19px}.planning-desk .budget-total-input{padding-top:7px;padding-bottom:17px}.planning-desk .budget-total-input input{font-size:36px}.planning-desk .budget-balance{padding-top:17px;gap:19px}.planning-desk .budget-balance>span{font-size:11px}.planning-desk .budget-balance strong{font-size:20px}.planning-desk .budget-balance>span>small{font-size:9px;line-height:1.85}.planning-desk .planning-period-inputs{margin-top:21px;padding-top:19px}.planning-desk .planning-period-inputs h3{font-size:12px}.planning-desk .planning-period-inputs>div{gap:10px}.planning-desk .planning-period-inputs label,.planning-desk .planning-notes label,.planning-desk .planning-tool-details label{font-size:11px;gap:7px}.planning-desk .planning-period-inputs input,.planning-desk .planning-notes input,.planning-desk .planning-notes textarea,.planning-desk .planning-tool-details input,.planning-desk .planning-tool-details textarea{font-size:12px;padding:10px;line-height:1.8}.planning-desk .planning-period-inputs input[type=date]{font-size:11px;min-height:40px;padding:9px 6px}.planning-desk .planning-period-inputs .planning-objective{margin-top:14px}.planning-desk .planning-notes{margin-top:19px;padding:15px 0}.planning-desk .planning-notes>summary{font-size:11px;min-height:23px}.planning-desk .planning-notes>summary>span{font-size:9px;gap:3px}.planning-desk .budget-seed-actions{flex-direction:column;gap:8px;margin-top:20px}.planning-desk .budget-seed-actions>.button:first-child{min-height:40px;font-size:12px}.planning-desk .planning-reset,.planning-desk .planning-undo{font-size:11px;min-height:31px}.planning-desk .draft-hint{font-size:10px;line-height:1.95;margin-bottom:14px}.planning-desk .planning-threshold-toggle{font-size:11px;min-height:32px}.planning-desk .draft-advanced label{font-size:11px}.planning-desk .draft-advanced input{font-size:12px;min-height:39px}.planning-desk .draft-advanced>small{font-size:10px;line-height:1.9}.planning-desk .budget-allocation-board{padding:0;background:none;border:0}.planning-desk .budget-allocation-board>.section-heading{margin-bottom:15px;align-items:flex-start;gap:9px}.planning-desk .budget-allocation-board>.section-heading>h2{font-size:14px;white-space:nowrap}.planning-desk .budget-allocation-board>.section-heading>span{font-size:9px;max-width:175px;line-height:1.8}.planning-desk .budget-channel-cards{grid-template-columns:1fr;gap:14px}.planning-desk .budget-channel-card{padding:20px;border-radius:18px}.planning-desk .allocation-channel-heading{align-items:center}.planning-desk .allocation-channel-heading>span{font-size:15px}.planning-desk .planning-lock-button{font-size:10px;min-height:31px;padding:6px 8px;gap:5px}.planning-desk .allocation-input{margin-top:19px;margin-bottom:15px}.planning-desk .allocation-input input{font-size:32px}.planning-desk .allocation-input>small{font-size:11px}.planning-desk .planning-fixed-note{font-size:10px;line-height:1.8}.planning-desk .planning-input-error{font-size:11px;line-height:1.8}.planning-desk .allocation-reference{font-size:10px;line-height:1.8;margin-top:13px}.planning-desk .planning-fill-remainder{min-height:31px;font-size:11px;margin-top:11px}.planning-desk .planning-constraints-toggle{padding-top:15px;margin-top:14px;min-height:54px}.planning-desk .planning-constraints-toggle>span{font-size:12px}.planning-desk .planning-constraints-toggle small{font-size:10px;margin-top:4px}.planning-desk .planning-tool-details{padding-top:17px}.planning-desk .planning-bound-inputs{gap:11px;margin-bottom:15px}.planning-desk .planning-fixed-editor>small{font-size:10px}.planning-desk .allocation-legend{font-size:10px;gap:14px;margin-top:17px}.planning-desk .allocation-legend>span:last-child{font-size:9px;display:block;margin-left:0;flex-basis:100%}.planning-desk .budget-check-action{margin-top:19px;padding-top:17px;gap:13px}.planning-desk .budget-check-action>p{font-size:11px;line-height:1.9;text-align:left}.planning-desk .budget-check-action>.button{align-self:stretch;font-size:12px;min-height:43px}.planning-desk .planning-result{padding:19px;border-radius:18px;margin-top:22px}.planning-desk .planning-result>.section-heading{align-items:flex-start;flex-wrap:wrap;gap:12px}.planning-desk .planning-result>.section-heading h2{font-size:14px}.planning-desk .planning-result>.section-heading>.button{min-height:34px;font-size:11px}.planning-desk .planning-readiness{grid-template-columns:1fr;gap:11px;margin-top:17px}.planning-desk .planning-readiness>div{padding:15px 16px;border-radius:13px}.planning-desk .planning-readiness span{font-size:10px;margin-bottom:5px}.planning-desk .planning-readiness strong{font-size:16px}.planning-desk .planning-readiness small{font-size:11px;line-height:1.9;margin-top:6px}.planning-desk .planning-result-period{font-size:10px;gap:7px;line-height:1.9;margin:17px 0}.planning-desk .planning-result-period>span,.planning-desk .planning-result-period>strong{flex-basis:100%}.planning-desk .planning-result-period>svg{transform:rotate(90deg);width:12px;height:12px}.planning-desk .planning-result-period>small{font-size:10px;line-height:1.9}.planning-desk .draft-check-values{grid-template-columns:1fr 1fr;gap:16px 18px;padding:17px 0}.planning-desk .draft-check-values>span{font-size:10px}.planning-desk .draft-check-values strong{font-size:20px;line-height:1.6;margin-top:7px}.planning-desk .draft-checks>div{grid-template-columns:minmax(0,1fr) auto;gap:7px 12px;padding:15px 0}.planning-desk .draft-checks strong{font-size:13px;grid-column:1;grid-row:1}.planning-desk .draft-checks strong>small{font-size:11px;line-height:1.8}.planning-desk .draft-checks>div>span{font-size:10px;grid-column:1;grid-row:2}.planning-desk .draft-checks>div>span:last-child{grid-column:2;grid-row:1;font-size:14px;line-height:1.7}.planning-desk .draft-result-foot{font-size:11px;line-height:1.95}.planning-desk .technical-details{font-size:10px;line-height:1.95}.planning-desk .technical-details>pre{font-size:10px;padding:12px;max-height:230px}
+}
+@media(prefers-reduced-motion:reduce){.planning-desk *{animation:none!important;transition:none!important}.planning-desk button:active{transform:none}}
+@media(prefers-contrast:more){.planning-desk .planning-reference-strip,.planning-desk .budget-total-card,.planning-desk .budget-channel-card,.planning-desk .planning-readiness>div{border-color:#9fae97}.planning-desk .planning-reference-strip small,.planning-desk .budget-balance>span,.planning-desk .budget-balance>span>small,.planning-desk .planning-period-inputs label,.planning-desk .planning-notes label,.planning-desk .planning-tool-details label,.planning-desk .draft-hint,.planning-desk .allocation-reference,.planning-desk .planning-constraints-toggle small,.planning-desk .draft-result-foot{color:#57694e}.planning-desk .planning-readiness small{color:#68795b}.planning-desk .planning-readiness>.pending small{color:#84704a}}
+
+/* Task information stays legible; muted material is reserved for decoration. */
+.planning-desk.budget-desk .planning-reference-strip span{font-size:12px;color:#5b6d61}
+.planning-desk.budget-desk .planning-reference-strip strong{font-size:17px;color:#40564c}
+.planning-desk.budget-desk .planning-reference-strip>div:last-child strong{color:#40564c}
+.planning-desk.budget-desk .planning-reference-strip small{font-size:12px;color:#5b6d61;line-height:1.85}
+.planning-desk.budget-desk .budget-balance>span,.planning-desk.budget-desk .budget-balance>span>small{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .budget-balance strong{color:#40564c}
+.planning-desk.budget-desk .planning-period-inputs h3{font-size:13px;color:#40564c}
+.planning-desk.budget-desk .planning-period-inputs label,.planning-desk.budget-desk .planning-notes label,.planning-desk.budget-desk .planning-tool-details label{font-size:12px;color:#5b6d61}
+.planning-desk.budget-desk .planning-period-inputs input,.planning-desk.budget-desk .planning-notes input,.planning-desk.budget-desk .planning-notes textarea,.planning-desk.budget-desk .planning-tool-details input,.planning-desk.budget-desk .planning-tool-details textarea{font-size:13px;color:#40564c}
+.planning-desk.budget-desk .planning-period-inputs input::placeholder,.planning-desk.budget-desk .planning-notes input::placeholder,.planning-desk.budget-desk .planning-notes textarea::placeholder,.planning-desk.budget-desk .planning-tool-details input::placeholder,.planning-desk.budget-desk .planning-tool-details textarea::placeholder{font-size:11px;color:#66765f}
+.planning-desk.budget-desk .planning-period-inputs input[type=date]{font-size:12px;letter-spacing:-.4px}
+.planning-desk.budget-desk .planning-notes>summary{font-size:12px;color:#40564c}
+.planning-desk.budget-desk .planning-notes>summary>span{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .budget-seed-actions>.button:first-child{font-size:12px;color:#405b49}
+.planning-desk.budget-desk .planning-reset,.planning-desk.budget-desk .planning-undo{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .draft-hint{font-size:11px;color:#5b6d61;line-height:1.9}
+.planning-desk.budget-desk .planning-threshold-toggle{font-size:12px;color:#5b6d61}
+.planning-desk.budget-desk .draft-advanced label{font-size:12px;color:#5b6d61}
+.planning-desk.budget-desk .draft-advanced input{font-size:13px;color:#40564c}
+.planning-desk.budget-desk .draft-advanced>small{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .budget-allocation-board>.section-heading>span{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .allocation-channel-heading>span{color:#40564c}
+.planning-desk.budget-desk .planning-lock-button{font-size:11px;color:#5b6d61;min-height:31px}
+.planning-desk.budget-desk .planning-lock-button.locked{color:#6b6543}
+.planning-desk.budget-desk .allocation-input input{color:#40564c}
+.planning-desk.budget-desk .allocation-input input[readonly]{color:#686b46}
+.planning-desk.budget-desk .allocation-input>small{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .planning-fixed-note{font-size:11px;color:#6b694c}
+.planning-desk.budget-desk .planning-input-error{font-size:12px;color:#8b5e3e}
+.planning-desk.budget-desk .allocation-reference{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .planning-fill-remainder{font-size:11px;color:#4f705b;min-height:29px}
+.planning-desk.budget-desk .planning-constraints-toggle{color:#40564c}
+.planning-desk.budget-desk .planning-constraints-toggle>span{font-size:12px}
+.planning-desk.budget-desk .planning-constraints-toggle small{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .planning-fixed-editor>small{font-size:11px;color:#6b694c}
+.planning-desk.budget-desk .allocation-legend,.planning-desk.budget-desk .allocation-legend>span:last-child{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .budget-check-action>p{font-size:12px;color:#5b6d61}
+.planning-desk.budget-desk .budget-check-action>.button{font-size:12px}
+.planning-desk.budget-desk .planning-result>.section-heading h2{color:#40564c}
+.planning-desk.budget-desk .planning-result>.section-heading>.button{font-size:12px;color:#4f705b}
+.planning-desk.budget-desk .planning-readiness span{font-size:12px;color:#5b6d61}
+.planning-desk.budget-desk .planning-readiness strong{color:#40575b}
+.planning-desk.budget-desk .planning-readiness>.pending strong{color:#80683f}
+.planning-desk.budget-desk .planning-readiness small{font-size:12px;color:#5b6d61}
+.planning-desk.budget-desk .planning-readiness>.pending small{color:#806b47}
+.planning-desk.budget-desk .planning-result-period{font-size:12px;color:#5b6d61}
+.planning-desk.budget-desk .planning-result-period>strong{color:#40564c}
+.planning-desk.budget-desk .planning-result-period>small{font-size:11px;color:#80683f}
+.planning-desk.budget-desk .draft-check-values>span{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .draft-check-values strong{color:#40564c}
+.planning-desk.budget-desk .draft-checks strong{color:#40564c}
+.planning-desk.budget-desk .draft-checks strong>small{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .draft-checks>div>span{font-size:11px;color:#5b6d61}
+.planning-desk.budget-desk .draft-checks>div>span:last-child{font-size:13px;color:#40564c}
+.planning-desk.budget-desk .planning-fix-reason{font-size:11px;color:#796743}
+.planning-desk.budget-desk .draft-result-foot{font-size:12px;color:#5b6d61}
+.planning-desk.budget-desk .technical-details{font-size:11px;color:#5b6d61}
+@media(max-width:760px){.planning-desk.budget-desk .planning-reference-strip strong{font-size:16px}.planning-desk.budget-desk .planning-reference-strip small{font-size:11px}.planning-desk.budget-desk .planning-period-inputs input,.planning-desk.budget-desk .planning-notes input,.planning-desk.budget-desk .planning-notes textarea,.planning-desk.budget-desk .planning-tool-details input,.planning-desk.budget-desk .planning-tool-details textarea,.planning-desk.budget-desk .draft-advanced input{font-size:16px}.planning-desk.budget-desk .planning-period-inputs input[type=date]{font-size:14px}.planning-desk.budget-desk .planning-notes>summary>span{font-size:10px}.planning-desk.budget-desk .planning-lock-button{font-size:11px}.planning-desk.budget-desk .budget-allocation-board>.section-heading>span{font-size:10px}.planning-desk.budget-desk .planning-readiness small{font-size:11px}.planning-desk.budget-desk .draft-result-foot{font-size:11px}.planning-desk.budget-desk .planning-result-period{font-size:11px}}

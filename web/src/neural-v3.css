@@ -1,0 +1,72 @@
+/* Fibers and pulses are material layers of the original API edge, never new relationships. */
+.neural-v3 .neural-svg .neural-edge{transition:opacity .2s ease}
+.neural-v3 .neural-svg .neural-edge>path{pointer-events:none;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.neural-v3 .neural-svg .neural-edge>.thread-envelope{stroke-width:7;opacity:.035;stroke-dasharray:none}
+.neural-v3 .neural-svg .neural-edge>.thread-fiber{stroke-width:.6;opacity:.48;stroke-dasharray:none}
+.neural-v3 .neural-svg .neural-edge>.fiber-right{opacity:.31}
+.neural-v3 .neural-svg .neural-edge>.thread-core{stroke-width:.8;opacity:.58;stroke-dasharray:none}
+.neural-v3 .neural-svg .neural-edge.active>.thread-envelope{stroke:#b2edf0;stroke-width:8;opacity:.055}
+.neural-v3 .neural-svg .neural-edge.active>.thread-fiber{stroke:#a6d7de;stroke-width:.65;opacity:.47}
+.neural-v3 .neural-svg .neural-edge.active>.fiber-right{stroke:#d5dfc9;opacity:.29}
+.neural-v3 .neural-svg .neural-edge.active>.thread-core{stroke:#b3e0e7;stroke-width:1.05;opacity:.83}
+.neural-v3 .neural-svg .neural-edge.interaction-edge>.thread-envelope{stroke:#b8f2ee;stroke-width:10;opacity:.085}
+.neural-v3 .neural-svg .neural-edge.interaction-edge>.thread-fiber{stroke:#b7e5e3;stroke-width:.8;opacity:.65}
+.neural-v3 .neural-svg .neural-edge.interaction-edge>.fiber-right{stroke:#ebdfb4;opacity:.46}
+.neural-v3 .neural-svg .neural-edge.interaction-edge>.thread-core{stroke:#d4f5f0;stroke-width:1.2;opacity:.96}
+.neural-v3 .neural-svg .neural-edge.gap-edge>.thread-envelope{stroke:#c8a77c;stroke-width:3;opacity:.035}
+.neural-v3 .neural-svg .neural-edge.gap-edge>.thread-core{stroke:#c9af88;stroke-width:.9;opacity:.44;stroke-dasharray:2 6}
+.neural-v3 .neural-svg .neural-edge.gap-edge.interaction-edge>.thread-core{stroke:#e5cda4;stroke-width:1.3;opacity:.92;stroke-dasharray:2 6}
+.neural-v3 .neural-svg .neural-edge.muted-edge{opacity:.15}
+.neural-v3 .neural-svg .edge-signals{opacity:.7;pointer-events:none;transition:opacity .15s ease}
+.neural-v3 .neural-svg .neural-edge.active .edge-signals{opacity:.94}
+.neural-v3 .neural-svg .neural-edge.interaction-edge .edge-signals{opacity:1}
+.neural-v3 .neural-svg .edge-signals.signals-muted{opacity:.14}
+.neural-v3 .neural-svg .neural-particle{fill:#d0f6f0;opacity:.95}
+.neural-v3 .neural-svg .neural-particle-halo{fill:#80cfda;opacity:.42}
+.neural-v3 .neural-svg .neural-particle-secondary{fill:#d7d7b5;opacity:.58;pointer-events:none}
+.neural-v3 .neural-svg .motion-paused .edge-signals,.neural-v3 .neural-svg.motion-paused .edge-signals{opacity:.62}
+.neural-v3 .neural-svg .neural-node{transition:opacity .2s ease}
+.neural-v3 .neural-svg .neural-node.muted-node{opacity:.27}
+.neural-v3 .neural-svg .neuron-aura{opacity:.035;transition:opacity .16s ease}
+.neural-v3 .neural-svg .neuron-contact{fill:none;stroke:#bcdfdf;stroke-width:.8;stroke-opacity:0;stroke-dasharray:1 5;pointer-events:none;transition:stroke-opacity .15s ease}
+.neural-v3 .neural-svg .neuron-rim-light{fill:none;stroke:#e1f0d6;stroke-opacity:.36;stroke-width:.7;stroke-linecap:round;pointer-events:none}
+.neural-v3 .neural-svg .neuron-shell{fill:#0a2231;stroke:#aac9d4;stroke-opacity:.34}
+.neural-v3 .neural-svg .neural-node.active .neuron-aura{opacity:.095}
+.neural-v3 .neural-svg .neural-node.active .neuron-contact{stroke-opacity:.24}
+.neural-v3 .neural-svg .neural-node.active .neuron-shell{stroke:#e4fbf8;stroke-opacity:.8;stroke-width:1}
+.neural-v3 .neural-svg .neural-node.interaction-node,.neural-v3 .neural-svg .neural-node.interaction-neighbor{opacity:1}
+.neural-v3 .neural-svg .neural-node.interaction-node .neuron-aura{opacity:.17}
+.neural-v3 .neural-svg .neural-node.interaction-node .neuron-contact{stroke-opacity:.73}
+.neural-v3 .neural-svg .neural-node.interaction-node .neuron-shell{stroke:#effffb;stroke-width:1.25;stroke-opacity:1}
+.neural-v3 .neural-svg .neural-node.interaction-node .neuron-label{fill:#f0fffa}
+.neural-v3 .neural-svg .neural-node.interaction-neighbor .neuron-aura{opacity:.078}
+.neural-v3 .neural-svg .neural-node.interaction-neighbor .neuron-shell{stroke:#cbe9e5;stroke-opacity:.63}
+.neural-v3 .neural-svg .neural-node.interaction-neighbor .neuron-label{fill:#d4e9e7}
+.neural-v3 .neural-svg .neural-node:focus-visible .neuron-contact{stroke-opacity:1;stroke-dasharray:none;stroke-width:1.4}
+.neural-v3 .neural-svg .neural-node:focus-visible .neuron-shell{stroke:#f4fff7;stroke-width:1.5;stroke-opacity:1}
+.neural-v3 .neural-svg .neural-node:active .neuron-body{filter:brightness(1.12)}
+.neural-v3 .neural-svg .neural-node.missing.interaction-node .neuron-contact{stroke:#d5bc91}
+.neural-v3 .neural-svg .neural-node.missing.interaction-node .neuron-aura{fill:#c6ab7e;opacity:.12}
+.neural-v3 .neural-svg .neural-node.missing.compact.interaction-node .neuron-caption{opacity:1}
+.neural-v3 .neural-svg .neural-node.missing.compact.interaction-node .neuron-label{font-size:12px;fill:#e6cda7;stroke:#0b1d29;stroke-width:5px}
+.neural-v3 .network-tooltip{border-color:#c2e7df30;box-shadow:0 12px 34px #0003,inset 0 1px 0 #e9fff511;background:linear-gradient(145deg,#294753ed,#142d3bec)}
+@media(max-width:760px){
+  .neural-v3 .network-preview-svg .neural-edge>.thread-envelope{stroke-width:5;opacity:.045}
+  .neural-v3 .network-preview-svg .neural-edge>.thread-fiber{stroke-width:.65;opacity:.45}
+  .neural-v3 .network-preview-svg .neural-edge>.thread-core{stroke-width:1;opacity:.62}
+  .neural-v3 .network-preview-svg .neural-edge.active>.thread-core{stroke-width:1.35;opacity:.87}
+  .neural-v3 .network-preview-svg .neural-edge.gap-edge>.thread-core{stroke-width:.9;opacity:.43;stroke-dasharray:2 6}
+  .neural-v3 .network-preview-svg .neural-particle{r:2.1px}
+  .neural-v3 .network-preview-svg .neural-particle-secondary{r:1.1px;opacity:.53}
+  .neural-v3 .network-preview-svg .neuron-contact{stroke-width:1.1}
+}
+@media(prefers-reduced-motion:reduce){
+  .neural-v3 .neural-svg .edge-signals{display:none!important}
+  .neural-v3 .neural-svg .neural-edge,.neural-v3 .neural-svg .neural-node,.neural-v3 .neural-svg .neuron-aura,.neural-v3 .neural-svg .neuron-contact{transition:none!important}
+}
+@media(prefers-contrast:more){
+  .neural-v3 .neural-svg .neural-edge>.thread-core{opacity:.88;stroke-width:1.2}
+  .neural-v3 .neural-svg .neural-edge>.thread-fiber{opacity:.32}
+  .neural-v3 .neural-svg .neural-node.muted-node{opacity:.5}
+  .neural-v3 .neural-svg .neural-edge.interaction-edge>.thread-core{stroke:#e1fff8;stroke-width:1.7;opacity:1}
+}

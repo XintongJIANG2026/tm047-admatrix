@@ -1,0 +1,169 @@
+{
+  "models": [
+    {
+      "model": "deepseek-v4-1-flash-261017",
+      "usage": {
+        "requests": 4,
+        "successfulResponses": 4,
+        "reportedTokens": 2541,
+        "unreportedRequests": 0,
+        "lastSuccessAt": "2026-11-03T15:55:09+00:00",
+        "scope": "current_server_process"
+      },
+      "cases": [
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 1269
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 1031
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 1175
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 1347
+        }
+      ]
+    },
+    {
+      "model": "glm-5-3-flash-260828",
+      "usage": {
+        "requests": 4,
+        "successfulResponses": 4,
+        "reportedTokens": 2859,
+        "unreportedRequests": 0,
+        "lastSuccessAt": "2026-11-03T15:55:20+00:00",
+        "scope": "current_server_process"
+      },
+      "cases": [
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 3062
+        },
+        {
+          "passed": false,
+          "httpStatus": 200,
+          "latencyMs": 2478
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 2576
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 3366
+        }
+      ]
+    },
+    {
+      "model": "kimi-k3-1-pro-261024",
+      "usage": {
+        "requests": 4,
+        "successfulResponses": 4,
+        "reportedTokens": 2636,
+        "unreportedRequests": 0,
+        "lastSuccessAt": "2026-11-03T15:55:34+00:00",
+        "scope": "current_server_process"
+      },
+      "cases": [
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 3451
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 2929
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 4165
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 3611
+        }
+      ]
+    },
+    {
+      "model": "doubao-seed-2-1-pro-260915",
+      "usage": {
+        "requests": 4,
+        "successfulResponses": 4,
+        "reportedTokens": 3188,
+        "unreportedRequests": 0,
+        "lastSuccessAt": "2026-11-03T15:55:42+00:00",
+        "scope": "current_server_process"
+      },
+      "cases": [
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 2681
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 1332
+        },
+        {
+          "passed": false,
+          "httpStatus": 200,
+          "latencyMs": 1536
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 2244
+        }
+      ]
+    },
+    {
+      "model": "doubao-seed-2-1-lite-260915",
+      "usage": {
+        "requests": 4,
+        "successfulResponses": 4,
+        "reportedTokens": 3227,
+        "unreportedRequests": 0,
+        "lastSuccessAt": "2026-11-03T15:55:48+00:00",
+        "scope": "current_server_process"
+      },
+      "cases": [
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 1291
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 1317
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 1696
+        },
+        {
+          "passed": true,
+          "httpStatus": 200,
+          "latencyMs": 1791
+        }
+      ]
+    }
+  ]
+}

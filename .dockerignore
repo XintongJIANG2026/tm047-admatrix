@@ -1,0 +1,17 @@
+# Allow only runtime source, Python requirements and the built frontend.
+**
+!requirements.txt
+!release-evidence/
+!release-evidence/demo_metadata.json
+!release-evidence/demo_weekly.tsv
+!release-evidence/demo_materials.csv
+!server/
+!server/*.py
+!web/
+!web/dist/
+!web/dist/**
+**/__pycache__/
+**/*.pyc
+**/.env
+**/.env.*
+**/.DS_Store

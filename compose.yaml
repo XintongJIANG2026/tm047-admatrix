@@ -1,0 +1,15 @@
+services:
+  admatrix:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: admatrix-local:1.0-rc
+    init: true
+    environment:
+      ADMATRIX_MODE: ${ADMATRIX_MODE:-demo}
+    ports:
+      - "127.0.0.1:${ADMATRIX_HOST_PORT:-8765}:8765"
+    volumes:
+      - admatrix-private:/data
+volumes:
+  admatrix-private:

@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-03",
+  "source": "synthetic_only",
+  "businessDataUsed": false,
+  "businessUpliftMeasured": false,
+  "incrementality": {
+    "estimate": 7.944924262539923,
+    "low": 4.285903736142749,
+    "high": 11.603944788937095,
+    "treatmentUnits": 80,
+    "controlUnits": 80,
+    "estimator": "randomized_difference_in_changes",
+    "uncertainty": "approximate_95_percent_interval",
+    "assumptions": [
+      "documented_random_assignment",
+      "independent_units",
+      "no_cross_unit_interference"
+    ],
+    "plantedEffect": 8.0,
+    "independentUnits": 160,
+    "recoveryRuns": 200,
+    "intervalCoverage": 0.95,
+    "nullFalsePositiveRate": 0.05,
+    "businessStatus": "blocked_no_randomized_business_design"
+  },
+  "reinforcementLearning": {
+    "algorithm": "finite_horizon_tabular_Q_learning_in_simulator",
+    "objectives": [
+      "saturating_response",
+      "concentration_penalty",
+      "turnover_penalty"
+    ],
+    "reward": "response - 0.30 * HHI - 0.035 * turnover",
+    "discount": 0.95,
+    "episodesPerCandidate": 4000,
+    "trainingSeeds": [
+      11,
+      23,
+      37
+    ],
+    "candidateCount": 9,
+    "validationEpisodes": 80,
+    "holdoutEpisodes": 200,
+    "horizon": 6,
+    "constraints": {
+      "totalUnits": 10,
+      "channelMin": 1,
+      "channelCap": 6,
+      "maxL1Change": 4
+    },
+    "baselines": [
+      {
+        "policy": "fixed_equalish",
+        "utility": {
+          "mean": 51.42378143673727,
+          "low": 51.27888066506647,
+          "high": 51.56868220840808,
+          "n": 200,
+          "method": "normal_approximation_95"
+        },
+        "meanResponse": 52.035781436737274,
+        "meanTurnover": 0.0,
+        "violations": 0
+      },
+      {
+        "policy": "validation_selected_static",
+        "utility": {
+          "mean": 51.42378143673727,
+          "low": 51.27888066506647,
+          "high": 51.56868220840808,
+          "n": 200,
+          "method": "normal_approximation_95"
+        },
+        "meanResponse": 52.035781436737274,
+        "meanTurnover": 0.0,
+        "violations": 0
+      },
+      {
+        "policy": "trained_q_policy",
+        "utility": {
+          "mean": 50.15683108245505,
+          "low": 49.98517082737321,
+          "high": 50.32849133753689,
+          "n": 200,
+          "method": "normal_approximation_95"
+        },
+        "meanResponse": 51.227806082455054,
+        "meanTurnover": 10.105,
+        "violations": 0
+      }
+    ],
+    "selectedVersion": "q-seed11-alpha0.32",
+    "perTrainingSeed": [
+      {
+        "trainingSeed": 11,
+        "version": "q-seed11-alpha0.32",
+        "holdoutUtility": {
+          "mean": 50.15683108245505,
+          "low": 49.98517082737321,
+          "high": 50.32849133753689,
+          "n": 200,
+          "method": "normal_approximation_95"
+        }
+      },
+      {
+        "trainingSeed": 23,
+        "version": "q-seed23-alpha0.32",
+        "holdoutUtility": {
+          "mean": 50.0206750024968,
+          "low": 49.85194822361193,
+          "high": 50.189401781381676,
+          "n": 200,
+          "method": "normal_approximation_95"
+        }
+      },
+      {
+        "trainingSeed": 37,
+        "version": "q-seed37-alpha0.32",
+        "holdoutUtility": {
+          "mean": 50.11085229197226,
+          "low": 49.9760533778461,
+          "high": 50.245651206098415,
+          "n": 200,
+          "method": "normal_approximation_95"
+        }
+      }
+    ],
+    "curve": [
+      {
+        "episode": 100,
+        "exploratoryReturn": 49.144546367995865
+      },
+      {
+        "episode": 200,
+        "exploratoryReturn": 48.57756289848588
+      },
+      {
+        "episode": 300,
+        "exploratoryReturn": 50.24729925312222
+      },
+      {
+        "episode": 400,
+        "exploratoryReturn": 50.946507917921885
+      },
+      {
+        "episode": 500,
+        "exploratoryReturn": 48.121035943365264
+      },
+      {
+        "episode": 600,
+        "exploratoryReturn": 46.50794501060975
+      },
+      {
+        "episode": 700,
+        "exploratoryReturn": 46.976699205984545
+      },
+      {
+        "episode": 800,
+        "exploratoryReturn": 50.70937838582553
+      },
+      {
+        "episode": 900,
+        "exploratoryReturn": 50.86174866113897
+      },
+      {
+        "episode": 1000,
+        "exploratoryReturn": 48.72404373516335
+      },
+      {
+        "episode": 1100,
+        "exploratoryReturn": 51.10178155512152
+      },
+      {
+        "episode": 1200,
+        "exploratoryReturn": 44.6865522978907
+      },
+      {
+        "episode": 1300,
+        "exploratoryReturn": 47.85493455155212
+      },
+      {
+        "episode": 1400,
+        "exploratoryReturn": 48.1601320958154
+      },
+      {
+        "episode": 1500,
+        "exploratoryReturn": 50.69662794994913
+      },
+      {
+        "episode": 1600,
+        "exploratoryReturn": 52.036103601753645
+      },
+      {
+        "episode": 1700,
+        "exploratoryReturn": 49.9009672072995
+      },
+      {
+        "episode": 1800,
+        "exploratoryReturn": 50.15203400826991
+      },
+      {
+        "episode": 1900,
+        "exploratoryReturn": 49.79001201520555
+      },
+      {
+        "episode": 2000,
+        "exploratoryReturn": 52.933326865866725
+      },
+      {
+        "episode": 2100,
+        "exploratoryReturn": 49.60380051203198
+      },
+      {
+        "episode": 2200,
+        "exploratoryReturn": 48.41060279566864
+      },
+      {
+        "episode": 2300,
+        "exploratoryReturn": 49.61450442073907
+      },
+      {
+        "episode": 2400,
+        "exploratoryReturn": 50.22423129198516
+      },
+      {
+        "episode": 2500,
+        "exploratoryReturn": 49.994399092074346
+      },
+      {
+        "episode": 2600,
+        "exploratoryReturn": 48.90375373444132
+      },
+      {
+        "episode": 2700,
+        "exploratoryReturn": 49.40220198098101
+      },
+      {
+        "episode": 2800,
+        "exploratoryReturn": 49.357534364469224
+      },
+      {
+        "episode": 2900,
+        "exploratoryReturn": 47.775396711185614
+      },
+      {
+        "episode": 3000,
+        "exploratoryReturn": 49.857985511740765
+      },
+      {
+        "episode": 3100,
+        "exploratoryReturn": 50.53182714580726
+      },
+      {
+        "episode": 3200,
+        "exploratoryReturn": 52.05475322203111
+      },
+      {
+        "episode": 3300,
+        "exploratoryReturn": 49.0933595662678
+      },
+      {
+        "episode": 3400,
+        "exploratoryReturn": 48.9662210282604
+      },
+      {
+        "episode": 3500,
+        "exploratoryReturn": 52.523139118581
+      },
+      {
+        "episode": 3600,
+        "exploratoryReturn": 52.128152634887094
+      },
+      {
+        "episode": 3700,
+        "exploratoryReturn": 50.329804903410995
+      },
+      {
+        "episode": 3800,
+        "exploratoryReturn": 50.257212632526986
+      },
+      {
+        "episode": 3900,
+        "exploratoryReturn": 48.27540112223311
+      },
+      {
+        "episode": 4000,
+        "exploratoryReturn": 49.85368029354569
+      }
+    ],
+    "candidates": [
+      {
+        "version": "q-seed11-alpha0.08",
+        "trainingSeed": 11,
+        "learningRate": 0.08,
+        "validationUtility": 48.03911489892459
+      },
+      {
+        "version": "q-seed11-alpha0.18",
+        "trainingSeed": 11,
+        "learningRate": 0.18,
+        "validationUtility": 49.114794021178795
+      },
+      {
+        "version": "q-seed11-alpha0.32",
+        "trainingSeed": 11,
+        "learningRate": 0.32,
+        "validationUtility": 50.301763481638616
+      },
+      {
+        "version": "q-seed23-alpha0.08",
+        "trainingSeed": 23,
+        "learningRate": 0.08,
+        "validationUtility": 46.31386815653043
+      },
+      {
+        "version": "q-seed23-alpha0.18",
+        "trainingSeed": 23,
+        "learningRate": 0.18,
+        "validationUtility": 48.604291734727454
+      },
+      {
+        "version": "q-seed23-alpha0.32",
+        "trainingSeed": 23,
+        "learningRate": 0.32,
+        "validationUtility": 49.896220381761445
+      },
+      {
+        "version": "q-seed37-alpha0.08",
+        "trainingSeed": 37,
+        "learningRate": 0.08,
+        "validationUtility": 47.50840935665955
+      },
+      {
+        "version": "q-seed37-alpha0.18",
+        "trainingSeed": 37,
+        "learningRate": 0.18,
+        "validationUtility": 49.079332977441474
+      },
+      {
+        "version": "q-seed37-alpha0.32",
+        "trainingSeed": 37,
+        "learningRate": 0.32,
+        "validationUtility": 50.17348524739551
+      }
+    ],
+    "checkpointSha256": "6b534f885bd80f7dd5f8849eb5f4ca419cdfd04a82abf685ff41f083b2a8f060",
+    "offlineBusinessRLTrained": false
+  },
+  "harness": {
+    "rounds": 1,
+    "generator": "predefined_learning_rate_candidates",
+    "steps": [
+      "freeze_inputs",
+      "generate_candidates",
+      "train_in_sandbox",
+      "validate_and_select",
+      "sealed_holdout_evaluation",
+      "human_approval",
+      "versioned_rollback"
+    ],
+    "gate": {
+      "eligibleForHumanReview": false,
+      "pairedUtilityDelta": {
+        "mean": -1.2669503542822262,
+        "low": -1.4350742868714033,
+        "high": -1.0988264216930492,
+        "n": 200,
+        "method": "normal_approximation_95"
+      },
+      "constraintViolations": 0,
+      "semanticRegressions": null,
+      "semanticRegressionCheck": "not_run",
+      "productionChanged": false,
+      "humanApprovalRequired": true,
+      "status": "rejected_keep_baseline"
+    },
+    "rollbackVersion": "validation_selected_static",
+    "automaticDeployment": false,
+    "autonomousCodeRewrite": false
+  },
+  "limitations": [
+    "Designed simulator, not real advertising response or a reproduction of ABPlanner.",
+    "Approximate confidence intervals assume independent units/episodes.",
+    "One bounded parameter search does not establish recursive self-improvement.",
+    "Business APIs, randomized lift evidence and logged-policy offline RL remain unavailable."
+  ]
+}

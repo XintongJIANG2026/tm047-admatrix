@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-04",
+  "source": "synthetic_only",
+  "businessDataUsed": false,
+  "environment": "delayed_adstock_v2",
+  "horizon": 12,
+  "protocolSha256": "cf36aa67ac1b98a9b68a357dfee68e669379922f58fa37aafeffa59470de6cd3",
+  "initialBaseline": "static-21",
+  "algorithm": "bootstrap_ensemble_model_based_RL_with_constrained_CEM_MPC",
+  "evolutionKind": "feedback_guided_data_acquisition_model_retraining_and_sandbox_policy_promotion",
+  "history": [
+    {
+      "generation": 1,
+      "version": "mpc-h4-world-g0",
+      "checkpoint": "52095495a26ffeac5888c9622ca5214441f260e60d28ddf085a397c965eb60c9",
+      "trainingTransitions": 1440,
+      "diagnostics": {
+        "acquisition": "initial_random_logging",
+        "usedGateOrFinalData": false
+      },
+      "decision": {
+        "accepted": true,
+        "scope": "synthetic_sandbox_only",
+        "versusIncumbent": {
+          "mean": 1.4997005069428873,
+          "low": 1.1817446192615713,
+          "high": 1.8176563946242033,
+          "n": 48,
+          "z": 2.65
+        },
+        "versusImmediateReference": {
+          "mean": 13.368503464329937,
+          "low": 12.904905231969817,
+          "high": 13.832101696690057,
+          "n": 48,
+          "z": 2.65
+        },
+        "constraintViolations": 0,
+        "productionChanged": false
+      }
+    },
+    {
+      "generation": 2,
+      "version": "mpc-h6-world-g1",
+      "checkpoint": "058e2e9fc9bed89050f273b762cd8cebf3b9f17156043a1d1d84b8ffc76304ed",
+      "trainingTransitions": 2304,
+      "diagnostics": {
+        "meanAbsolutePredictionError": 0.03270788801874063,
+        "p95AbsolutePredictionError": 0.07271299412195631,
+        "hardStates": 16,
+        "resetTransitions": 96,
+        "acquisition": "development_model_error_and_ensemble_disagreement",
+        "sandboxResetAccessRequired": true,
+        "usedGateOrFinalData": false
+      },
+      "decision": {
+        "accepted": true,
+        "scope": "synthetic_sandbox_only",
+        "versusIncumbent": {
+          "mean": 1.6550836324520202,
+          "low": 1.233937737070164,
+          "high": 2.0762295278338763,
+          "n": 48,
+          "z": 2.65
+        },
+        "versusImmediateReference": {
+          "mean": 15.041186403219752,
+          "low": 14.638487827016846,
+          "high": 15.44388497942266,
+          "n": 48,
+          "z": 2.65
+        },
+        "constraintViolations": 0,
+        "productionChanged": false
+      }
+    },
+    {
+      "generation": 3,
+      "version": "mpc-h8-world-g2",
+      "checkpoint": "08096c8606ca42ccc70558dae4c01cc18e774938e64acfb3502c3470f047b329",
+      "trainingTransitions": 3168,
+      "diagnostics": {
+        "meanAbsolutePredictionError": 0.03162086598938634,
+        "p95AbsolutePredictionError": 0.07687549827989928,
+        "hardStates": 16,
+        "resetTransitions": 96,
+        "acquisition": "development_model_error_and_ensemble_disagreement",
+        "sandboxResetAccessRequired": true,
+        "usedGateOrFinalData": false
+      },
+      "decision": {
+        "accepted": false,
+        "scope": "synthetic_sandbox_only",
+        "versusIncumbent": {
+          "mean": -0.10533086863273529,
+          "low": -0.3599851875457591,
+          "high": 0.14932345028028854,
+          "n": 48,
+          "z": 2.65
+        },
+        "versusImmediateReference": {
+          "mean": 14.880301522488978,
+          "low": 14.424171570518235,
+          "high": 15.33643147445972,
+          "n": 48,
+          "z": 2.65
+        },
+        "constraintViolations": 0,
+        "productionChanged": false
+      }
+    }
+  ],
+  "selectedVersion": "mpc-h6-world-g1",
+  "selectedCheckpoint": "058e2e9fc9bed89050f273b762cd8cebf3b9f17156043a1d1d84b8ffc76304ed",
+  "primaryEpisodes": 160,
+  "primaryPolicies": [
+    {
+      "policy": "development_selected_static",
+      "utility": {
+        "mean": 57.901002884552476,
+        "low": 57.610193471659976,
+        "high": 58.191812297444976,
+        "n": 160,
+        "z": 1.96
+      },
+      "violations": 0,
+      "meanTurnover": 1.0
+    },
+    {
+      "policy": "learned_immediate_greedy",
+      "utility": {
+        "mean": 45.95957061784106,
+        "low": 45.804781079344444,
+        "high": 46.114360156337675,
+        "n": 160,
+        "z": 1.96
+      },
+      "violations": 0,
+      "meanTurnover": 3.0
+    },
+    {
+      "policy": "accepted_evolving_policy",
+      "utility": {
+        "mean": 61.06262014721686,
+        "low": 60.72382442955932,
+        "high": 61.4014158648744,
+        "n": 160,
+        "z": 1.96
+      },
+      "violations": 0,
+      "meanTurnover": 12.55625
+    },
+    {
+      "policy": "known_model_MPC_reference",
+      "utility": {
+        "mean": 61.06462235866228,
+        "low": 60.732304837230366,
+        "high": 61.39693988009419,
+        "n": 160,
+        "z": 1.96
+      },
+      "violations": 0,
+      "meanTurnover": 12.925
+    }
+  ],
+  "primaryComparisons": {
+    "development_selected_static": {
+      "mean": 3.1616172626643886,
+      "low": 3.0730142628556996,
+      "high": 3.2502202624730776,
+      "n": 160,
+      "z": 1.96
+    },
+    "learned_immediate_greedy": {
+      "mean": 15.103049529375806,
+      "low": 14.910662355836543,
+      "high": 15.295436702915069,
+      "n": 160,
+      "z": 1.96
+    },
+    "known_model_MPC_reference": {
+      "mean": -0.0020022114454136377,
+      "low": -0.10038148308298543,
+      "high": 0.09637706019215815,
+      "n": 160,
+      "z": 1.96
+    }
+  },
+  "stress": [
+    {
+      "scenario": "fast_context_switch",
+      "deltaVersusGreedy": {
+        "mean": 14.996325735798909,
+        "low": 14.780832254036106,
+        "high": 15.211819217561711,
+        "n": 60,
+        "z": 1.96
+      },
+      "constraintViolations": 0
+    },
+    {
+      "scenario": "slower_carryover",
+      "deltaVersusGreedy": {
+        "mean": 8.61870327589681,
+        "low": 8.405361062805097,
+        "high": 8.832045488988522,
+        "n": 60,
+        "z": 1.96
+      },
+      "constraintViolations": 0
+    },
+    {
+      "scenario": "shifted_channel_response",
+      "deltaVersusGreedy": {
+        "mean": 17.41323259984414,
+        "low": 16.947703482794513,
+        "high": 17.878761716893766,
+        "n": 60,
+        "z": 1.96
+      },
+      "constraintViolations": 0
+    }
+  ],
+  "bootstrapRetrains": [
+    {
+      "bootstrapRetrainSeed": 11,
+      "deltaVersusOwnGreedy": {
+        "mean": 14.794158879946409,
+        "low": 14.519970746738291,
+        "high": 15.068347013154526,
+        "n": 60,
+        "z": 1.96
+      },
+      "note": "same_acquired_batch_not_full_pipeline_replication"
+    },
+    {
+      "bootstrapRetrainSeed": 23,
+      "deltaVersusOwnGreedy": {
+        "mean": 14.993075918420335,
+        "low": 14.722661306143108,
+        "high": 15.263490530697561,
+        "n": 60,
+        "z": 1.96
+      },
+      "note": "same_acquired_batch_not_full_pipeline_replication"
+    },
+    {
+      "bootstrapRetrainSeed": 37,
+      "deltaVersusOwnGreedy": {
+        "mean": 14.921543264312358,
+        "low": 14.651293372860081,
+        "high": 15.191793155764636,
+        "n": 60,
+        "z": 1.96
+      },
+      "note": "same_acquired_batch_not_full_pipeline_replication"
+    }
+  ],
+  "trainingTransitions": 3168,
+  "trainingLogSha256": "8a2d74e97aaa34e61523f1168df864a28d83e0d54e720f29c5639dafc5be35df",
+  "finalHoldoutUsedForSelection": false,
+  "productionChanged": false,
+  "businessUpliftMeasured": false,
+  "autonomousSourceCodeMutation": false,
+  "scope": "synthetic_sandbox_only",
+  "limitations": [
+    "New simulator; v1 and v2 numbers are not directly comparable.",
+    "Learned model class and planning settings are human-designed; not general recursive self-improvement.",
+    "Known-model MPC is a diagnostic reference under finite search, not a mathematical upper bound.",
+    "Normal intervals assume independent episodes; promotion uses a conservative approximate family-wise threshold.",
+    "Failure-state resets require simulator access; not available on real ad accounts.",
+    "No real advertising data, causal uplift measurement, CQL/PETS reproduction or industry SOTA claim."
+  ]
+}

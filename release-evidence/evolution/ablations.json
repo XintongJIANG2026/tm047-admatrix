@@ -1,0 +1,64 @@
+{
+  "protocol": {
+    "analysis": "post_primary_diagnostic_not_preregistered_primary",
+    "seedStart": 841000,
+    "episodes": 100,
+    "factors": [
+      "world_model_data_and_weights",
+      "planning_horizon"
+    ],
+    "selectionChangesAllowed": false
+  },
+  "means": {
+    "initial_model_h4": {
+      "mean": 59.481687425435034,
+      "low": 59.093020434361776,
+      "high": 59.87035441650829,
+      "n": 100,
+      "z": 1.96
+    },
+    "initial_model_h6": {
+      "mean": 61.15886309880783,
+      "low": 60.78583055354602,
+      "high": 61.531895644069635,
+      "n": 100,
+      "z": 1.96
+    },
+    "updated_model_h4": {
+      "mean": 59.718424180584236,
+      "low": 59.30457626997192,
+      "high": 60.132272091196555,
+      "n": 100,
+      "z": 1.96
+    },
+    "updated_model_h6": {
+      "mean": 61.317927556549016,
+      "low": 60.95144497486957,
+      "high": 61.684410138228465,
+      "n": 100,
+      "z": 1.96
+    }
+  },
+  "updateEffectAtSameHorizon": {
+    "mean": 0.15906445774118752,
+    "low": 0.04527997187553848,
+    "high": 0.27284894360683654,
+    "n": 100,
+    "z": 1.96
+  },
+  "planningEffectAtSameModel": {
+    "mean": 1.6771756733727947,
+    "low": 1.4681033016088487,
+    "high": 1.8862480451367407,
+    "n": 100,
+    "z": 1.96
+  },
+  "totalEffect": {
+    "mean": 1.8362401311139822,
+    "low": 1.626122089821151,
+    "high": 2.0463581724068134,
+    "n": 100,
+    "z": 1.96
+  },
+  "acceptedPolicyUnchanged": true
+}

@@ -1,0 +1,65 @@
+/* Product tasks lead the entry; graph diagnostics live with source details. */
+.neural-stage .canvas-heading { max-width: 540px; }
+.neural-stage .canvas-heading .map-purpose {
+  max-width: 460px;
+  margin-top: 12px;
+  color: #a8c1cb;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.map-quick-actions {
+  display: flex;
+  pointer-events: auto;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+.map-quick-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 36px;
+  padding: 8px 13px;
+  border: 1px solid #b5d7df28;
+  border-radius: 20px;
+  background: #a8d6db08;
+  color: #b9d4dc;
+  font-size: 11px;
+  line-height: 1.4;
+  transition: background .18s, border-color .18s;
+}
+.map-quick-actions button:hover { background: #a8d6db1c; border-color: #b5d7df70; }
+.map-quick-actions button:focus-visible { outline: 2px solid #c5e5e4; outline-offset: 3px; }
+.map-quick-actions .map-primary-action {
+  background: #c0dcd8;
+  border-color: #d4ede480;
+  color: #102b33;
+  font-weight: 600;
+}
+.map-quick-actions .map-primary-action:hover { background: #d1e9e4; }
+.product-desk-heading { min-height: 100px; align-items: flex-start; padding: 4px 0 15px; }
+.product-desk-heading h1 { font-size: 29px; line-height: 1.3; }
+.product-desk-heading p { max-width: 560px; }
+.source-audit-heading { min-height: 0; }
+@media (min-width: 761px) and (max-width: 1180px) {
+  .neural-stage .canvas-heading { max-width: 450px; }
+  .neural-stage .canvas-heading .map-purpose { font-size: 11px; max-width: 410px; }
+  .map-quick-actions { margin-top: 12px; gap: 6px; }
+  .map-quick-actions button { min-height: 33px; padding: 7px 11px; }
+}
+@media (max-width: 760px) {
+  .product-desk-heading { min-height: 0; gap: 16px; padding-bottom: 15px; }
+  .product-desk-heading h1 { font-size: 27px; }
+  .neural-stage .canvas-heading { max-width: none; }
+  .neural-stage .canvas-heading .map-purpose { max-width: 340px; font-size: 12px; margin-top: 10px; line-height: 1.7; }
+  .map-quick-actions { margin-top: 14px; gap: 7px; }
+  .map-quick-actions button { min-height: 36px; font-size: 11px; padding: 8px 11px; gap: 6px; }
+  .neural-stage .map-search { margin-top: 19px; }
+  .view-map .workspace-switch { width: auto; min-width: 64px; gap: 7px; }
+  .view-map .workspace-switch strong { display: inline; font-size: 13px; letter-spacing: 0; }
+  .view-map .workspace-switch strong span { display: none; }
+  .view-map .floating-topbar { gap: 6px; }
+  .view-map .global-context { margin-left: 0; }
+}

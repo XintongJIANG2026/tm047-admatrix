@@ -1,19 +1,44 @@
 # 星衡 AdMatrix
 
-星衡把投放周报、素材和追投记录放在同一份工作底稿上。复盘时顺着来源核对金额和缺失字段，讨论下一轮预算时用同一总额比较分配方案。
+**投放周会前，查清花费、追到原表，在同一个预算下比较下一轮方案。**
 
-[下载完整作品](./AI%E5%88%9B%E6%96%B0%E5%BA%94%E7%94%A8%E5%A4%A7%E8%B5%9B-tm047-%E6%98%9F%E8%A1%A1AdMatrix-%E5%AE%8C%E6%95%B4%E4%BD%9C%E5%93%81.zip) · [阅读作品说明](./AI%E5%88%9B%E6%96%B0%E5%BA%94%E7%94%A8%E5%A4%A7%E8%B5%9B-tm047-%E6%98%9F%E8%A1%A1AdMatrix-%E4%BD%9C%E5%93%81%E8%AF%B4%E6%98%8E.pdf) · [观看操作演示](./AI%E5%88%9B%E6%96%B0%E5%BA%94%E7%94%A8%E5%A4%A7%E8%B5%9B-tm047-%E6%98%9F%E8%A1%A1AdMatrix-%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4)
+![星衡 AdMatrix 投放复盘工作台，展示合成投放周报](assets/workspace.webp)
 
-## 启动演示
+[终期海报](docs/AI-星衡AdMatrix-终期海报.png) · [作品说明](docs/AI-星衡AdMatrix-作品说明.pdf) · [演示视频](video/AI-星衡AdMatrix-演示视频.mp4)
 
-解压完整作品包，进入 `星衡AdMatrix` 目录，运行 `docker compose up --build`。打开 [本地工作台](http://127.0.0.1:8765/) 即可查看合成周报和素材。也可以安装 `requirements.txt` 后运行 `python3 scripts/start_demo.py`。首次构建需要访问基础镜像仓库和 Python 包源。
+## 这样用
 
-尝试问「11 月 9 日至 15 日各工具花了多少钱」，再沿来源检查成交字段。到预算页设定总额、固定费用和上下限，就能并排比较历史份额、等额参考和人工方案。
+| 业务问题 | 工作台里的操作 |
+| --- | --- |
+| 这期钱花在哪里？ | 看各渠道消耗和成交披露。遇到缺失，先核对原表周期和行号。 |
+| 哪笔素材费需要再核？ | 打开素材批次，确认它和主表费用的包含关系，再决定如何记录。 |
+| 下轮预算怎么分？ | 填固定费和渠道上下限，对照不同分配方案，导出讨论稿。 |
 
-Docker Hub 拉取受限时，可以提前从 Docker 官方镜像的 AWS ECR 副本取得基础镜像，再执行同一条 Compose 命令。
+![预算对比实拍，比较同一总额下的方案，合成样本](assets/budget.webp)
+
+## 快速开始
+
+[下载完整作品包](xintong-admatrix-final.zip)
+
+克隆仓库或解压作品包后，在项目目录运行：
 
 ```sh
-docker pull public.ecr.aws/docker/library/python:3.12-slim
-docker tag public.ecr.aws/docker/library/python:3.12-slim python:3.12-slim
 docker compose up --build
 ```
+
+打开 http://127.0.0.1:8765。演示预载 12 条合成周报和 3 条素材，无需模型密钥。首次构建会获取基础镜像与依赖。停止时运行 `docker compose down`。也可以使用 Python 3.10+，安装 `requirements.txt` 后运行 `python3 scripts/start_demo.py`。前端已预构建。
+
+## 问数、证据和复核经验
+
+助手把自然语言转成查询计划，计算在本地完成，结果带有周期和来源行。查询成交缺失时，系统可随结果附上同一份底稿里已经复核的经验。更换底稿后重新按新数据计算。持续学习与策略自进化在独立合成沙箱内验证，保留版本比较与回退记录。
+
+[运行与数据说明](docs/使用说明.md) · [模型接入](docs/模型接入.md) · [飞书只读接入](docs/飞书连接.md) · [策略实验](docs/策略实验.md)
+
+## 开发与验证
+
+- Python 依赖在 `requirements.txt`，后端测试运行 `python3 -m unittest discover -s tests -q`。
+- 如需重建前端，使用 Node.js 20+，在 `web` 执行 `npm ci && npm run build`。
+- 可以用 `python3 tests/http_review_notes_smoke.py -q` 复查经验回看。
+- 发布包只带合成数据和可复验记录。依赖许可见 [第三方组件](THIRD_PARTY_NOTICES.md)。
+
+维护者 xintong · tm047
